@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cổng thông tin giảng dạy số của thầy Chau Pho Ly – Giáo viên Khoa CNTT: bài giảng điện tử, học liệu, bài tập thực hành và tài nguyên E-learning.">
+  <meta property="og:title" content="Chau Pho Ly – Giáo viên Khoa CNTT | Cổng thông tin giảng dạy số">
+  <meta property="og:description" content="Đào tạo – Giảng dạy Tin học, ứng dụng CNTT trong dạy học và chia sẻ học liệu số E-learning.">
+  <meta property="og:type" content="website">
+  <title>Chau Pho Ly – Giáo viên Khoa CNTT | Cổng thông tin giảng dạy số</title>
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="top-navbar">
+    <div class="nav-container">
+      <div class="brand-wrapper">
+        <a href="#top" id="brandLink" class="brand-box">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2" ry="2"></rect>
+              <line x1="2" y1="20" x2="22" y2="20"></line>
+              <polyline points="9 8 7 10 9 12"></polyline>
+              <polyline points="15 8 17 10 15 12"></polyline>
+              <line x1="13" y1="7" x2="11" y2="13"></line>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">CHAU PHO LY</span>
+            <span class="brand-subtitle">Giáo viên Khoa CNTT</span>
+          </div>
+        </a>
+        <div class="nav-divider" aria-hidden="true"></div>
+      </div>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu">
+          <li>
+            <button type="button" class="nav-link active" data-nav="Trang chủ" aria-current="page">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              Trang chủ
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-nav="Giảng dạy">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+              Giảng dạy
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-nav="Học liệu">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              Học liệu
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-nav="Bài giảng số">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <polygon points="10 8 15 10.5 10 13 10 8" fill="currentColor"></polygon>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              Bài giảng số
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-nav="Tiện ích">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+              Tiện ích
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-nav="Liên hệ">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              Liên hệ
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <button type="button" id="searchBtn" class="search-btn" title="Tìm kiếm nhanh" aria-label="Tìm kiếm nhanh môn học và học liệu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero-wrapper" aria-labelledby="heroHeading">
+    <div class="hero-bg-decor" aria-hidden="true">
+      <svg class="cherry-blossom-decor" viewBox="0 0 300 280" fill="none">
+        <path d="M-10 20 Q 70 55, 145 35 T 230 15" stroke="#6d4c41" stroke-width="5" stroke-linecap="round"/>
+        <path d="M40 42 Q 85 95, 130 130" stroke="#6d4c41" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M10 90 Q 45 135, 35 190" stroke="#6d4c41" stroke-width="3" stroke-linecap="round"/>
+        <g transform="translate(65,45)">
+          <circle cx="0" cy="-12" r="9" fill="#f8bbd0"/><circle cx="11" cy="-4" r="9" fill="#f48fb1"/>
+          <circle cx="7" cy="10" r="9" fill="#f8bbd0"/><circle cx="-7" cy="10" r="9" fill="#f48fb1"/>
+          <circle cx="-11" cy="-4" r="9" fill="#f8bbd0"/><circle cx="0" cy="0" r="5" fill="#c2185b"/>
+        </g>
+        <g transform="translate(135,34) scale(0.85)">
+          <circle cx="0" cy="-12" r="9" fill="#fce4ec"/><circle cx="11" cy="-4" r="9" fill="#f48fb1"/>
+          <circle cx="7" cy="10" r="9" fill="#f8bbd0"/><circle cx="-7" cy="10" r="9" fill="#f48fb1"/>
+          <circle cx="-11" cy="-4" r="9" fill="#fce4ec"/><circle cx="0" cy="0" r="5" fill="#ad1457"/>
+        </g>
+        <g transform="translate(32,115) scale(0.9)">
+          <circle cx="0" cy="-12" r="9" fill="#f48fb1"/><circle cx="11" cy="-4" r="9" fill="#f8bbd0"/>
+          <circle cx="7" cy="10" r="9" fill="#f48fb1"/><circle cx="-7" cy="10" r="9" fill="#f8bbd0"/>
+          <circle cx="-11" cy="-4" r="9" fill="#f48fb1"/><circle cx="0" cy="0" r="5" fill="#c2185b"/>
+        </g>
+        <g transform="translate(105,112) scale(0.75)">
+          <circle cx="0" cy="-12" r="9" fill="#f8bbd0"/><circle cx="11" cy="-4" r="9" fill="#f48fb1"/>
+          <circle cx="7" cy="10" r="9" fill="#f8bbd0"/><circle cx="-7" cy="10" r="9" fill="#f48fb1"/>
+          <circle cx="-11" cy="-4" r="9" fill="#f8bbd0"/><circle cx="0" cy="0" r="5" fill="#c2185b"/>
+        </g>
+      </svg>
+
+      <svg class="network-globe-decor" viewBox="0 0 460 320" fill="none">
+        <defs>
+          <radialGradient id="globeGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+            <stop offset="60%" stop-color="#4fc3f7" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#0288d1" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="290" cy="155" r="145" fill="url(#globeGlow)"/>
+        <circle cx="290" cy="155" r="115" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <ellipse cx="290" cy="155" rx="115" ry="45" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.2"/>
+        <ellipse cx="290" cy="155" rx="55" ry="115" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.2"/>
+        <line x1="175" y1="155" x2="405" y2="155" stroke="#ffffff" stroke-opacity="0.45"/>
+        <line x1="290" y1="40" x2="290" y2="270" stroke="#ffffff" stroke-opacity="0.45"/>
+        <circle cx="215" cy="95" r="4" fill="#ffffff"/>
+        <circle cx="365" cy="85" r="4" fill="#ffffff"/>
+        <circle cx="385" cy="195" r="4" fill="#ffffff"/>
+        <circle cx="205" cy="200" r="4" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    <div class="hero-container">
+      <!-- Left: Portrait Avatar -->
+      <div class="avatar-column">
+        <button type="button" id="avatarTrigger" class="avatar-outer-glow" title="Nhấn để thay đổi ảnh đại diện" aria-label="Thay đổi ảnh đại diện">
+          <span class="avatar-frame">
+            <img id="teacherAvatarImg" src="assets/avatar.jpg" alt="Thầy Chau Pho Ly - Giáo viên Khoa CNTT" width="240" height="240">
+          </span>
+          <span class="avatar-upload-hint" aria-hidden="true">📷 Đổi ảnh đại diện</span>
+        </button>
+        <input type="file" id="avatarInput" class="avatar-input" accept="image/*" aria-label="Chọn tệp ảnh đại diện">
+      </div>
+
+      <!-- Center: Name, Title & Mission Bullets -->
+      <div class="hero-center">
+        <h1 id="heroHeading" class="script-name">Chau Pho Ly</h1>
+
+        <div class="role-badge">
+          <div class="role-badge-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+              <line x1="2" y1="20" x2="22" y2="20"></line>
+              <polyline points="9 8 7 10 9 12"></polyline>
+              <polyline points="15 8 17 10 15 12"></polyline>
+            </svg>
+          </div>
+          <div class="role-badge-text">GIÁO VIÊN <span>KHOA</span> CNTT</div>
+        </div>
+
+        <ul class="feature-checklist">
+          <li>
+            <span class="check-circle" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            Đào tạo – Giảng dạy Tin học
+          </li>
+          <li>
+            <span class="check-circle" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            Ứng dụng CNTT trong dạy học
+          </li>
+          <li>
+            <span class="check-circle" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            Xây dựng học liệu số – E-learning
+          </li>
+          <li>
+            <span class="check-circle" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            Chia sẻ kiến thức &amp; công cụ dạy học hiệu quả
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: Laptop + Floating Tech Icons + Stack of Books -->
+      <div class="hero-illustration" aria-hidden="true">
+        <svg width="370" height="255" viewBox="0 0 380 260" fill="none">
+          <defs>
+            <linearGradient id="laptopScreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0d47a1"/>
+              <stop offset="50%" stop-color="#1976d2"/>
+              <stop offset="100%" stop-color="#42a5f5"/>
+            </linearGradient>
+          </defs>
+
+          <g transform="translate(88, 12)">
+            <circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.28)" stroke="#ffffff" stroke-width="1.8"/>
+            <path d="M17 29h14a5 5 0 0 0 1-9.9 6.5 6.5 0 0 0-12.5-1.5A4.5 4.5 0 0 0 17 29z" fill="#ffffff"/>
+            <path d="M24 26v-5m-2.5 2.5L24 21l2.5 2.5" stroke="#0288d1" stroke-width="1.8" stroke-linecap="round"/>
+          </g>
+
+          <g transform="translate(175, 4)">
+            <circle cx="25" cy="25" r="23" fill="rgba(255,255,255,0.32)" stroke="#ffffff" stroke-width="1.8"/>
+            <path d="M14 21a16 16 0 0 1 22 0M18 25a10 10 0 0 1 14 0M22 29a4 4 0 0 1 6 0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="25" cy="33" r="2" fill="#ffffff"/>
+          </g>
+
+          <g transform="translate(262, 34)">
+            <circle cx="23" cy="23" r="21" fill="rgba(255,255,255,0.28)" stroke="#ffffff" stroke-width="1.8"/>
+            <rect x="13" y="15" width="20" height="13" rx="2" stroke="#ffffff" stroke-width="2"/>
+            <line x1="18" y1="32" x2="28" y2="32" stroke="#ffffff" stroke-width="2"/>
+          </g>
+
+          <g transform="translate(316, 94)">
+            <circle cx="22" cy="22" r="20" fill="rgba(255,255,255,0.28)" stroke="#ffffff" stroke-width="1.8"/>
+            <rect x="13" y="13" width="18" height="5" rx="1.5" stroke="#ffffff" stroke-width="1.8"/>
+            <rect x="13" y="20" width="18" height="5" rx="1.5" stroke="#ffffff" stroke-width="1.8"/>
+            <rect x="13" y="27" width="18" height="5" rx="1.5" stroke="#ffffff" stroke-width="1.8"/>
+          </g>
+
+          <ellipse cx="195" cy="238" rx="170" ry="12" fill="rgba(0, 66, 153, 0.16)"/>
+
+          <path d="M38 205 L66 205 L62 232 L42 232 Z" fill="#ffffff"/>
+          <path d="M52 205 C42 190, 32 188, 36 178 C46 180, 50 192, 52 205 Z" fill="#4caf50"/>
+          <path d="M52 205 C62 188, 74 186, 68 175 C58 178, 54 190, 52 205 Z" fill="#66bb6a"/>
+          <path d="M52 205 C50 185, 52 172, 55 168 C58 176, 56 190, 52 205 Z" fill="#2e7d32"/>
+
+          <g transform="translate(76, 102)">
+            <rect x="14" y="0" width="166" height="114" rx="8" fill="#1e293b" stroke="#cbd5e1" stroke-width="3"/>
+            <rect x="21" y="7" width="152" height="100" rx="4" fill="url(#laptopScreenGrad)"/>
+            <rect x="28" y="14" width="42" height="5" rx="2.5" fill="#90caf9" opacity="0.7"/>
+            <rect x="28" y="23" width="60" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+            <rect x="28" y="31" width="35" height="4" rx="2" fill="#ff80ab" opacity="0.85"/>
+            <text x="97" y="68" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="34">&lt;/&gt;</text>
+            <path d="M0 114 L194 114 L184 126 L10 126 Z" fill="#e2e8f0"/>
+            <rect x="76" y="114" width="42" height="4" rx="2" fill="#94a3b8"/>
+          </g>
+
+          <g transform="translate(262, 146)">
+            <rect x="0" y="66" width="108" height="22" rx="4" fill="#1565c0"/>
+            <rect x="6" y="69" width="96" height="16" rx="2" fill="#1e88e5"/>
+            <text x="54" y="81" text-anchor="middle" fill="#ffffff" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="11.5">Python</text>
+
+            <rect x="6" y="44" width="104" height="22" rx="4" fill="#ef6c00"/>
+            <rect x="12" y="47" width="92" height="16" rx="2" fill="#ffa726"/>
+            <text x="58" y="59" text-anchor="middle" fill="#ffffff" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="11">JavaScript</text>
+
+            <rect x="2" y="22" width="104" height="22" rx="4" fill="#283593"/>
+            <rect x="8" y="25" width="92" height="16" rx="2" fill="#3949ab"/>
+            <text x="54" y="37" text-anchor="middle" fill="#ffffff" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="11.5">CSS</text>
+
+            <rect x="8" y="0" width="102" height="22" rx="4" fill="#c62828"/>
+            <rect x="14" y="3" width="90" height="16" rx="2" fill="#ef5350"/>
+            <text x="59" y="15" text-anchor="middle" fill="#ffffff" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="11.5">HTML</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN CONTENT: TABLE + 8 CARDS ================= -->
+  <main class="main-section">
+    <div class="dashboard-grid">
+      <!-- Left: Teaching Modules Table -->
+      <section class="subjects-panel" aria-labelledby="subjectsTitle">
+        <div class="panel-header">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z" fill="#e91e63"/>
+            <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" fill="#ad1457"/>
+          </svg>
+          <h2 id="subjectsTitle" class="panel-title">Các môn/Mô đun giảng dạy</h2>
+        </div>
+
+        <div class="table-responsive">
+          <table class="subjects-table">
+            <caption class="sr-only">Danh sách các môn học và mô đun giảng dạy cùng số giờ</caption>
+            <thead>
+              <tr>
+                <th scope="col">STT</th>
+                <th scope="col">MÔN HỌC, MÔ ĐUN</th>
+                <th scope="col">SỐ GIỜ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-subject="thiet-ke-web">
+                <td>1</td>
+                <td><button type="button" class="subject-btn">Thiết kế Web</button></td>
+                <td>75</td>
+              </tr>
+              <tr data-subject="lap-rap-pc">
+                <td>2</td>
+                <td><button type="button" class="subject-btn">Lắp ráp, cài đặt máy tính</button></td>
+                <td>75</td>
+              </tr>
+              <tr data-subject="bang-tinh">
+                <td>3</td>
+                <td><button type="button" class="subject-btn">Bảng tính điện tử</button></td>
+                <td>45</td>
+              </tr>
+              <tr data-subject="tieng-anh-cn">
+                <td>4</td>
+                <td><button type="button" class="subject-btn">Tiếng Anh chuyên ngành</button></td>
+                <td>60</td>
+              </tr>
+              <tr data-subject="thiet-bi-mang">
+                <td>5</td>
+                <td><button type="button" class="subject-btn">Cài đặt, vận hành một số thiết bị mạng</button></td>
+                <td>45</td>
+              </tr>
+              <tr data-href="https://chaupholy.github.io/mangmaytinh/">
+                <td>6</td>
+                <td>
+                  <a href="https://chaupholy.github.io/mangmaytinh/" target="_blank" rel="noopener noreferrer" class="subject-link">Mạng máy tính</a>
+                </td>
+                <td>45</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Right: 8 Digital Teaching Resource Cards -->
+      <section class="cards-grid" aria-labelledby="resourcesTitle">
+        <h2 id="resourcesTitle" class="sr-only">Kho tài nguyên giảng dạy số</h2>
+
+        <button type="button" class="resource-card card-blue" data-resource="bai-giang">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+              <polyline points="9 8 7 10 9 12"></polyline>
+              <polyline points="15 8 17 10 15 12"></polyline>
+            </svg>
+          </span>
+          <span class="card-title">Bài giảng</span>
+          <span class="card-desc">Bài giảng điện tử,<br>Slide, Video</span>
+        </button>
+
+        <button type="button" class="resource-card card-purple" data-resource="hoc-lieu">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+          </span>
+          <span class="card-title">Học liệu</span>
+          <span class="card-desc">Giáo trình, tài liệu<br>tham khảo</span>
+        </button>
+
+        <button type="button" class="resource-card card-green" data-resource="bai-tap">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <polygon points="10 8 15 10.5 10 13 10 8" fill="currentColor"></polygon>
+              <line x1="7" y1="21" x2="17" y2="21"></line>
+            </svg>
+          </span>
+          <span class="card-title">Bài tập</span>
+          <span class="card-desc">Thực hành,<br>ôn luyện</span>
+        </button>
+
+        <button type="button" class="resource-card card-orange" data-resource="de-kiem-tra">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+              <rect x="8" y="2" width="8" height="4" rx="1"></rect>
+              <polyline points="9 12 11 14 15 10"></polyline>
+              <line x1="9" y1="17" x2="15" y2="17"></line>
+            </svg>
+          </span>
+          <span class="card-title">Đề kiểm tra</span>
+          <span class="card-desc">Đề, ma trận,<br>đáp án</span>
+        </button>
+
+        <button type="button" class="resource-card card-pink" data-resource="cong-cu-cntt">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </span>
+          <span class="card-title">Công cụ CNTT</span>
+          <span class="card-desc">Phần mềm, tiện ích<br>hỗ trợ dạy học</span>
+        </button>
+
+        <button type="button" class="resource-card card-indigo" data-resource="du-an-mo-hinh">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="2" width="6" height="6" rx="1"></rect>
+              <rect x="2" y="16" width="6" height="6" rx="1"></rect>
+              <rect x="16" y="16" width="6" height="6" rx="1"></rect>
+              <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+            </svg>
+          </span>
+          <span class="card-title">Dự án – Mô hình</span>
+          <span class="card-desc">LAN, IoT, Arduino,<br>ESP32, ...</span>
+        </button>
+
+        <button type="button" class="resource-card card-violet" data-resource="e-learning">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </span>
+          <span class="card-title">E-learning (LMS)</span>
+          <span class="card-desc">Khóa học trực tuyến,<br>H5P, SCORM</span>
+        </button>
+
+        <button type="button" class="resource-card card-teal" data-resource="tai-nguyen-so">
+          <span class="card-icon-wrap" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+            </svg>
+          </span>
+          <span class="card-title">Tài nguyên số</span>
+          <span class="card-desc">Drive, OneDrive,<br>SharePoint</span>
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <div class="footer-brand">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 21h18"></path>
+            <path d="M5 21V7l7-4 7 4v14"></path>
+            <path d="M9 21v-6h6v6"></path>
+            <circle cx="12" cy="10" r="1.5"></circle>
+          </svg>
+          <span>Chau Pho Ly – Giáo viên Khoa CNTT</span>
+        </div>
+
+        <div class="footer-sep" aria-hidden="true"></div>
+
+        <div class="footer-slogan">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+            <line x1="2" y1="20" x2="22" y2="20"></line>
+            <polyline points="9 8 7 10 9 12"></polyline>
+            <polyline points="15 8 17 10 15 12"></polyline>
+          </svg>
+          <span>Học – Thực hành – Ứng dụng – Sáng tạo</span>
+        </div>
+      </div>
+
+      <div class="social-links" role="group" aria-label="Liên kết kênh học tập">
+        <button type="button" class="social-btn social-yt" data-social="youtube" title="Kênh YouTube bài giảng" aria-label="Kênh YouTube bài giảng">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <polygon points="9.5 7.5 16.5 12 9.5 16.5 9.5 7.5"></polygon>
+          </svg>
+        </button>
+        <button type="button" class="social-btn social-fb" data-social="facebook" title="Facebook" aria-label="Kết nối Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </button>
+        <a href="https://chaupholy.github.io" target="_blank" rel="noopener noreferrer" class="social-btn social-gh" title="GitHub - chaupholy.github.io" aria-label="Trang GitHub chaupholy.github.io">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <button type="button" class="social-btn social-cl" data-social="cloud" title="Kho lưu trữ đám mây" aria-label="Kho lưu trữ đám mây">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE MODAL ================= -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="modalTitle">Tiêu đề</h2>
+        <button type="button" id="closeModalBtn" class="close-modal" aria-label="Đóng hộp thoại">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+</body>
+</html>
