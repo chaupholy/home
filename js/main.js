@@ -669,6 +669,68 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  function openContactModal() {
+    const email = 'chaupholy@gmail.com';
+
+    const intro = document.createElement('p');
+    intro.textContent = 'Thông tin liên hệ thầy Chau Pho Ly – Giáo viên Khoa CNTT:';
+
+    const card = document.createElement('div');
+    card.className = 'contact-card';
+
+    const emailWrap = document.createElement('div');
+    emailWrap.className = 'contact-email-wrap';
+
+    const label = document.createElement('strong');
+    label.textContent = 'Email:';
+
+    const emailLink = document.createElement('a');
+    emailLink.href = `mailto:${email}`;
+    emailLink.className = 'contact-email-link';
+    emailLink.textContent = email;
+
+    emailWrap.append(label, emailLink);
+    card.appendChild(emailWrap);
+
+    const actions = document.createElement('div');
+    actions.className = 'contact-actions';
+
+    const copyBtn = document.createElement('button');
+    copyBtn.type = 'button';
+    copyBtn.className = 'btn-secondary';
+    copyBtn.textContent = 'Sao chép Email';
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email);
+        copyBtn.textContent = 'Đã sao chép!';
+        setTimeout(() => {
+          copyBtn.textContent = 'Sao chép Email';
+        }, 2000);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(emailLink);
+        const selection = window.getSelection();
+        if (selection) {
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        copyBtn.textContent = 'Đã chọn Email';
+        setTimeout(() => {
+          copyBtn.textContent = 'Sao chép Email';
+        }, 2000);
+      }
+    });
+
+    const sendBtn = document.createElement('a');
+    sendBtn.href = `mailto:${email}`;
+    sendBtn.className = 'btn-primary';
+    sendBtn.textContent = 'Gửi Email';
+
+    actions.append(copyBtn, sendBtn);
+
+    showModal('Liên hệ', [intro, card, actions]);
+  }
+
   // Navigation menu events
   navButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -676,6 +738,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const label = btn.dataset.nav;
       if (label === 'Bài giảng số') {
         openLecturesModal();
+      } else if (label === 'Liên hệ') {
+        openContactModal();
       } else if (label && label !== 'Trang chủ') {
         openResourceModal(
           `Chuyên mục: ${label}`,
@@ -683,7 +747,7 @@ document.addEventListener('DOMContentLoaded', () => {
           [
             'Đồng bộ dữ liệu 6 môn học/mô đun Khoa CNTT',
             'Hỗ trợ xem trực tuyến và tải về học liệu nhanh chóng',
-            'Liên hệ trực tiếp giáo viên qua mục Liên hệ hoặc Zalo/Email'
+            'Liên hệ trực tiếp giáo viên qua mục Liên hệ hoặc Email: chaupholy@gmail.com'
           ]
         );
       }
