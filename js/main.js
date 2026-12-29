@@ -137,6 +137,7 @@ const RESOURCES = {
   'tai-nguyen-so': {
     title: 'Tài nguyên số',
     desc: 'Kho lưu trữ đám mây đồng bộ giúp học sinh truy cập mọi lúc mọi nơi.',
+    url: 'https://pholy-portal.web.app',
     items: [
       'Kho lưu trữ Google Drive phân loại theo lớp/môn',
       'Thư mục chia sẻ OneDrive & SharePoint nhà trường',
@@ -611,7 +612,10 @@ document.addEventListener('DOMContentLoaded', () => {
         label: `Học liệu: ${r.title} – ${r.desc}`,
         searchText: normalizeText(`${r.title} ${r.desc} ${r.items.join(' ')}`),
         onSelect: () => {
-          if (id === 'bai-giang') {
+          if (r.url) {
+            window.open(r.url, '_blank', 'noopener,noreferrer');
+            closeModal();
+          } else if (id === 'bai-giang') {
             openLecturesModal();
           } else {
             openResourceModal(r.title, r.desc, r.items);
@@ -708,6 +712,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Resource cards events
   document.querySelectorAll('.resource-card[data-resource]').forEach((card) => {
+    if (card.tagName === 'A') return;
     card.addEventListener('click', () => {
       const resourceId = card.dataset.resource;
       if (resourceId === 'bai-giang') {
