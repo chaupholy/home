@@ -588,6 +588,13 @@ document.addEventListener('DOMContentLoaded', () => {
     emptyMsg.textContent = 'Không tìm thấy môn học hoặc học liệu phù hợp.';
 
     const searchableItems = [
+      {
+        label: 'Sổ tay giáo viên – Công cụ lập và in sổ tay giáo viên (A4)',
+        searchText: normalizeText('so tay giao vien bia ke hoach giang day in an a4'),
+        onSelect: () => {
+          window.location.href = 'so-tay/';
+        }
+      },
       ...Object.entries(SUBJECTS).map(([id, s]) => ({
         label: `${s.name} (${s.hours} giờ) – ${s.keywords}`,
         searchText: normalizeText(`${s.name} ${s.keywords} ${s.topics.join(' ')}`),

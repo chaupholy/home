@@ -1,0 +1,11 @@
+SỔ TAY GIÁO VIÊN – BẢN ĐIỀU CHỈNH V8
+
+ĐIỀU CHỈNH KHOẢNG CÁCH CHỮ TRANG BÌA
+- Tăng khoảng cách từ khung viền trái đến phần thông tin Môn học/Mô-đun, Lớp, Nghề, Họ tên giáo viên, Chữ ký, Học kỳ và Năm học.
+- Khoảng cách mục tiêu từ khung viền đến chữ khoảng 1,8 cm.
+- Giữ nguyên vị trí và kích thước khung viền, logo và các thiết lập khác của V7.
+
+CÁCH DÙNG
+1. Giải nén ZIP vào một thư mục mới.
+2. Mở index.html bằng Chrome hoặc Edge.
+3. Xem trước và in thử trang bìa trên giấy A4, hướng dọc.
